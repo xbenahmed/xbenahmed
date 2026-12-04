@@ -25,11 +25,12 @@ I'm a backend **.NET developer** who builds web applications with **C#, ASP.NET 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Featured project
+### Featured projects
 
 | Project | Built with | Highlights |
 |---|---|---|
 | [**School Automation System**](https://github.com/xbenahmed/school-automation-system) | ASP.NET Core MVC · EF Core · SQL Server · Identity | Four role portals, HMAC-signed QR attendance, Arabic/English RTL, dark mode, printable ID cards, 25 xUnit tests |
+| [**El Mohandes Physics Platform**](https://github.com/xbenahmed/elmohandes-physics-platform) | ASP.NET Core MVC · EF Core · SQL Server | Learning platform built for a freelance client: one-time access codes, lease-gated video, single-device binding, bilingual RTL/LTR UI, CI build |
 
 ### Connect
 
