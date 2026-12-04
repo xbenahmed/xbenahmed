@@ -30,7 +30,7 @@ I'm a backend **.NET developer** who builds web applications with **C#, ASP.NET 
 | Project | Built with | Highlights |
 |---|---|---|
 | [**School Automation System**](https://github.com/xbenahmed/school-automation-system) | ASP.NET Core MVC · EF Core · SQL Server · Identity | Four role portals, HMAC-signed QR attendance, Arabic/English RTL, dark mode, printable ID cards, 25 xUnit tests |
-| [**El Mohandes Physics Platform**](https://github.com/xbenahmed/elmohandes-physics-platform) | ASP.NET Core MVC · EF Core · SQL Server | Learning platform built for a freelance client: one-time access codes, lease-gated video, single-device binding, bilingual RTL/LTR UI, CI build |
+| [**El Mohandes Physics Platform**](https://github.com/xbenahmed/elmohandes-physics-platform) | ASP.NET Core MVC · EF Core · SQL Server | Learning platform for high-school physics (freelance, in production): one-time access codes, lease-gated video, single-device binding, bilingual RTL/LTR UI, CI build |
 
 ### Connect
 
